@@ -1,5 +1,2 @@
 flask
-pyodbc
 gunicorn
-pandas
-openpyxl
